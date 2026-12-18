@@ -109,6 +109,22 @@
     "bibtex": "@article{guridi2020natural,\n  author = {Guridi, Jose A. and Pertuze, Julio A. and Pfotenhauer, Sebastian M.},\n  title = {Natural laboratories as policy instruments for technological learning and institutional capacity building: The case of Chile's astronomy cluster},\n  journal = {Research Policy},\n  volume = {49},\n  number = {2},\n  pages = {103899},\n  year = {2020},\n  doi = {10.1016/j.respol.2019.103899}\n}"
   },
   {
+    "title": "What AI Gives and Takes from Qualitative Researchers",
+    "authors": [
+      "Jose A. Guridi",
+      "Mai Ichihara",
+      "Jessica McClearn",
+      "Daye Kang",
+      "Laura Cortes-Rico"
+    ],
+    "venue": "[CHI'27] ACM CHI Conference on Human Factors in Computing Systems, 2027. In press.",
+    "venue_es": "[CHI'27] ACM CHI Conference on Human Factors in Computing Systems, 2027. En prensa.",
+    "year": 2027,
+    "publication_type": "archival-conference",
+    "url": null,
+    "bibtex": "@inproceedings{guridi2027gives,\n  author = {Guridi, Jose A. and Ichihara, Mai and McClearn, Jessica and Kang, Daye and Cortes-Rico, Laura},\n  title = {What AI Gives and Takes from Qualitative Researchers},\n  booktitle = {Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems},\n  year = {2027},\n  doi = {10.1145/3856830.3876656},\n  note = {In press}\n}"
+  },
+  {
     "title": "Framing Responsible Design of AI for Mental Well-Being: AI as Primary Care, Nutritional Supplement, or Yoga Instructor?",
     "authors": [
       "Ned Cooper",
