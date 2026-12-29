@@ -121,7 +121,8 @@
     "venue_es": "[CHI'27] ACM CHI Conference on Human Factors in Computing Systems, 2027. En prensa.",
     "year": 2027,
     "publication_type": "archival-conference",
-    "url": null,
+    "url": "https://arxiv.org/abs/2612.44937",
+    "open_access_url": "https://arxiv.org/abs/2612.44937",
     "bibtex": "@inproceedings{guridi2027gives,\n  author = {Guridi, Jose A. and Ichihara, Mai and McClearn, Jessica and Kang, Daye and Cortes-Rico, Laura},\n  title = {What AI Gives and Takes from Qualitative Researchers},\n  booktitle = {Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems},\n  year = {2027},\n  doi = {10.1145/3856830.3876656},\n  note = {In press}\n}"
   },
   {
